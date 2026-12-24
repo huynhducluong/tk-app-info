@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThoughtKeeper – Privacy policy</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem;color:#1d2b28}a{color:#267568}h1{font-size:1.6rem}h2{font-size:1.2rem;margin-top:1.8rem}</style>
+</head>
+<body>
+<h1>ThoughtKeeper – Privacy policy</h1>
+<p>Last updated: 2026-12-25</p>
+
+<h2>What the app does</h2>
+<p>ThoughtKeeper is a personal note-taking app. Your notes are stored first in your own browser or device (IndexedDB). If you choose to connect Google, the app copies your notes to a Google Sheet and a Google Drive backup folder created in <strong>your own</strong> Google account.</p>
+
+<h2>Google permissions and why they are requested</h2>
+<ul>
+  <li><strong>Google Sheets</strong> – read and write the single spreadsheet that holds your notes.</li>
+  <li><strong>Google Drive (files created by the app)</strong> – create and update a backup folder and daily backup files (JSON, CSV) of your notes.</li>
+  <li><strong>Email address</strong> – confirm that the signed-in account is the account allowed to use the spreadsheet.</li>
+  <li><strong>Apps Script project (triggers, external requests)</strong> – run the sync and daily backup, and send a reminder signal to your device; the reminder never contains note content.</li>
+</ul>
+
+<h2>Data handling</h2>
+<ul>
+  <li>The app does not send your notes, email address or Google data to the developer or to any third party.</li>
+  <li>Access tokens are kept in memory only and are not written to storage or logs.</li>
+  <li>Push reminders use Firebase Cloud Messaging and carry only a signal, not note content.</li>
+  <li>The app does not use your Google data for advertising, analytics or model training.</li>
+</ul>
+
+<h2>Your control</h2>
+<p>You can disconnect at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> and delete the spreadsheet and backup folder from your Google Drive. Clearing the site data in your browser removes the notes stored on the device.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:huynhluong321998@gmail.com">huynhluong321998@gmail.com</a></p>
+
+<p lang="vi">Tóm tắt tiếng Việt: ThoughtKeeper chỉ ghi ghi chú vào Google Sheet và thư mục sao lưu thuộc tài khoản Google của chính bạn; không gửi nội dung cho nhà phát triển hay bên thứ ba; token chỉ ở bộ nhớ tạm.</p>
+</body>
+</html>
